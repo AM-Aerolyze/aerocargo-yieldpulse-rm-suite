@@ -5,7 +5,7 @@
 [![Live Executive Showcase](https://shields.io)](https://github.io)
 [![Python 3.12](https://shields.io)](run_pipeline.py)
 [![SQL Star Schema](https://shields.io)](sql/03_executive_kpi_views.sql)
-[![Power BI Full HD](https://shields.io)](powerbi/AeroCargo_YieldPulse_RM_Suite.pbix)
+[![Power BI Full HD](https://shields.io)](AeroCargo_YieldPulse_RM_Suite.pbix)
 
 ---
 
@@ -14,7 +14,7 @@
 **AeroCargo YieldPulse RM Suite** is a full-stack commercial aviation Business Intelligence platform engineered to solve the core revenue management challenges of an international hub cargo carrier operating **10 global routes and 20 daily flights** out of **Abu Dhabi (AUH)** across mixed passenger belly-hold and main-deck freighter fleets.
 
 * **Live Executive Portfolio Showcase:** [https://github.io](https://github.io)
-* **C-Suite Decision Memo:** [docs/Executive_Insights_Brief.md](docs/Executive_Insights_Brief.md)
+* **C-Suite Decision Memo:** [Executive_Insights_Brief.md](Executive_Insights_Brief.md)
 
 ### Locked Headline Telemetry (90-Day Operating Window | 1,800 Flight Legs | 49,846 AWBs)
 
@@ -35,18 +35,13 @@
 
 ```text
 aerocargo-yieldpulse-rm-suite/
-├── data/
-│   ├── raw/                             # Raw simulated AUH schedules and shipment tenders
-│   └── processed/                       # Validated Star Schema CSVs and SQLite database
+├── images/                              # Full HD dashboard screenshots (Pages 1, 2, and 3)
 ├── sql/
 │   ├── 01_ddl_star_schema.sql           # 5-table relational Star Schema DDL and indexes
 │   ├── 02_data_ingestion.sql            # Referential integrity and zero-orphan audit queries
 │   └── 03_executive_kpi_views.sql       # Boardroom CTE views and window contribution rankings
-├── powerbi/
-│   └── AeroCargo_YieldPulse_RM_Suite.pbix  # 3-page Full HD (1920x1080) C-Suite Power BI suite
-├── docs/
-│   ├── images/                          # Full HD dashboard screenshots (Pages 1, 2, and 3)
-│   └── Executive_Insights_Brief.md      # Boardroom BLUF decision memorandum
+├── AeroCargo_YieldPulse_RM_Suite.pbix   # 3-page Full HD (1920x1080) C-Suite Power BI suite
+├── Executive_Insights_Brief.md          # Boardroom BLUF decision memorandum
 ├── __init__.py                          # Package initialization
 ├── config.py                            # Deterministic seed (2030), 10-route specs, fleet capacities
 ├── generate_data.py                     # Native-Python flight, AWB, IRROPS, and truck generator
@@ -100,13 +95,13 @@ DIVIDE(HighYieldRev, UpliftedRev, 0)
 ## 5. Executive Power BI Dashboard Suite (1920 x 1080 Full HD)
 
 ### Page 1: Executive Portfolio Steering (AUH Hub)
-![Executive Portfolio Steering](docs/images/01_portfolio_steering.png)
+![Executive Portfolio Steering](images/01_portfolio_steering.png)
 
 ### Page 2: Live Flight Overbooking and OBPL Engine
-![Live Flight Overbooking and OBPL Engine](docs/images/02_overbooking_obpl.png)
+![Live Flight Overbooking and OBPL Engine](images/02_overbooking_obpl.png)
 
 ### Page 3: Network IRROPS, Truck Feeders and SLA Monitor
-![Network IRROPS and SLA Monitor](docs/images/03_irrops_sla_monitor.png)
+![Network IRROPS and SLA Monitor](images/03_irrops_sla_monitor.png)
 
 ---
 

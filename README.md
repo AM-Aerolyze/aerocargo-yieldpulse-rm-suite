@@ -13,7 +13,7 @@
 
 **AeroCargo YieldPulse RM Suite** is a full-stack commercial aviation Business Intelligence platform engineered to solve the core revenue management challenges of an international hub cargo carrier operating **10 global routes and 20 daily flights** out of **Abu Dhabi (AUH)** across mixed passenger belly-hold and main-deck freighter fleets.
 
-* **Live Executive Portfolio Showcase:** [https://github.io](https://github.io)
+* **Live Executive Portfolio Showcase:** [https://am-aerolyze.github.io/aerocargo-yieldpulse-rm-suite/)
 * **C-Suite Decision Memo:** [Executive_Insights_Brief.md](Executive_Insights_Brief.md)
 
 ### Locked Headline Telemetry (90-Day Operating Window | 1,800 Flight Legs | 49,846 AWBs)

@@ -3,7 +3,7 @@
 **End-to-End Air Cargo Revenue Management, Belly-Hold and Freighter Capacity Steering, and OBPL Optimization Engine (Abu Dhabi AUH Hub)**
 
 [![Live Executive Showcase](https://shields.io)](https://github.io)
-[![Python 3.12](https://shields.io)](src/run_pipeline.py)
+[![Python 3.12](https://shields.io)](run_pipeline.py)
 [![SQL Star Schema](https://shields.io)](sql/03_executive_kpi_views.sql)
 [![Power BI Full HD](https://shields.io)](powerbi/AeroCargo_YieldPulse_RM_Suite.pbix)
 
@@ -42,16 +42,16 @@ aerocargo-yieldpulse-rm-suite/
 │   ├── 01_ddl_star_schema.sql           # 5-table relational Star Schema DDL and indexes
 │   ├── 02_data_ingestion.sql            # Referential integrity and zero-orphan audit queries
 │   └── 03_executive_kpi_views.sql       # Boardroom CTE views and window contribution rankings
-├── src/
-│   ├── config.py                        # Deterministic seed (2030), 10-route specs, fleet capacities
-│   ├── generate_data.py                 # Native-Python flight, AWB, IRROPS, and truck generator
-│   ├── optimization_engine.py           # Live overbooking calibration and OBPL ranking engine
-│   └── run_pipeline.py                  # Master ETL orchestrator and automated QA assertions
 ├── powerbi/
 │   └── AeroCargo_YieldPulse_RM_Suite.pbix  # 3-page Full HD (1920x1080) C-Suite Power BI suite
 ├── docs/
 │   ├── images/                          # Full HD dashboard screenshots (Pages 1, 2, and 3)
 │   └── Executive_Insights_Brief.md      # Boardroom BLUF decision memorandum
+├── __init__.py                          # Package initialization
+├── config.py                            # Deterministic seed (2030), 10-route specs, fleet capacities
+├── generate_data.py                     # Native-Python flight, AWB, IRROPS, and truck generator
+├── optimization_engine.py               # Live overbooking calibration and OBPL ranking engine
+├── run_pipeline.py                      # Master ETL orchestrator and automated QA assertions
 ├── index.html                           # GitHub Pages interactive C-Suite showcase
 ├── requirements.txt                     # Environment specification
 └── README.md                            # Repository documentation
@@ -115,7 +115,7 @@ DIVIDE(HighYieldRev, UpliftedRev, 0)
 ```bash
 git clone https://github.com
 cd aerocargo-yieldpulse-rm-suite
-python -m src.run_pipeline
+python run_pipeline.py
 ```
 
 ---
